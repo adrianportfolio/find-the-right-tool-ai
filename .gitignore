@@ -1,0 +1,11 @@
+# Built vector database — rebuild with build_db.py, don't commit
+rag_db/
+
+# Downloaded source copy (if you save one locally)
+readme.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
